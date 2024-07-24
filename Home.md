@@ -105,7 +105,7 @@ We welcome contributions from the community! To contribute:
 
 ## Support
 
-If you encounter any issues or have questions, please check the [FAQ](https://github.com/your-repo/fluent-cms/wiki/FAQ) or [open an issue](https://github.com/your-repo/fluent-cms/issues).
+If you encounter any issues or have questions, please check the [FAQ](https://github.com/fluent-cms/fluent-cms/wiki/FAQ) or [open an issue](https://github.com/fluent-cms/fluent-cms/issues).
 
 ---
 
