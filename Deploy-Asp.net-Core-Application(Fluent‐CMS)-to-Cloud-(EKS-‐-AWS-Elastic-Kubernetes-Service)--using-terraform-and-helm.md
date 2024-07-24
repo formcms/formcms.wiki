@@ -31,3 +31,5 @@ Cloud is not free, and operations on cloud is slow, so test your code and config
    kubectl get pod  # find the pod whose name starts with cms-app
    kubectl logs cms-app-aspnet-core-6976f7b57f-rttwp -f
    ```
+
+# Deploy to EKS
