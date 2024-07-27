@@ -1,4 +1,4 @@
-ASP.NET Core App Error Handling - Returning Result vs Throwing Exceptions
+Please give me a like, if you think this wiki makes sense.
 
 In our ASP.NET Core application, we aim to avoid throwing exceptions for control flow due to the difficulties it introduces. Instead, we prefer returning `Result` objects using the [FluentResults](https://github.com/altmann/FluentResults) library.
 
