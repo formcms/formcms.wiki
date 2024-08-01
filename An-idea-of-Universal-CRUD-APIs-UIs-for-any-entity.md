@@ -21,7 +21,7 @@ So my initial thought is the Universal APIs should be slower than manually using
 My initial idea is add plug-in, but got advice it's too painful to debug.
 
 I got 3 ideas from community
-- add hooks function before and after write database, I have implemented this feature
+- add hooks function before and after write database, I have implemented this feature [Hook function demo](https://github.com/fluent-cms/fluent-cms/blob/main/server%2FFluentCMS.App%2FProgram.cs)
 - allow inputting regex to verify input, I am going to add this
 - support some dynamic language, 
 
