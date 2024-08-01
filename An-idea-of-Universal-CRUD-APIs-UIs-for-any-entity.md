@@ -30,4 +30,5 @@ I got 3 ideas from community
 - With Prime React and SWR, it's easy to write the Universal UI. 
 - With C# reflection, Dependency Inject, it's easy to add the Hooks, feature.
 
-
+## Conclusion
+With focus and efforts, I am glad finally turn the idea to a workable software.
