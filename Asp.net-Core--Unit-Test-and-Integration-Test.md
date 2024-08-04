@@ -1,5 +1,7 @@
+[![GitHub stars](https://img.shields.io/github/stars/fluent-cms/fluent-cms.svg?style=social&label=Star)](https://github.com/fluent-cms/fluent-cms/stargazers)
+Welcome to Fluent CMS! If you find it useful, please give it a star ⭐
 
-As the project supports multiple database platforms, it is essential to implement test automation. We conduct two types of tests: unit tests and integration tests. However, we prefer integration tests over unit tests for the following reasons:
+[Fluent CMS](https://github.com/fluent-cms/fluent-cms) - a Universal Entity CRUD (Create, Read, Update, Delete) APIs/UIs framework. As the project supports multiple database platforms, it is essential to implement test automation. We conduct two types of tests: unit tests and integration tests. However, we prefer integration tests over unit tests for the following reasons:
 
 1. **Simple Functions**: Some functions are straightforward, and preparing test data and mocking dependencies isn't worth the effort. For instance, a function that formats a date string might not need extensive unit testing. An integration test that verifies the formatted date within the context of a larger process is more valuable.
 
