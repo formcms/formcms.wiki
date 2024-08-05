@@ -1,54 +1,78 @@
-# Welcome to Fluent CMS
+# Fluent CMS - CRUD (Create, Read, Update, Delete) for any entities
+[![GitHub stars](https://img.shields.io/github/stars/fluent-cms/fluent-cms.svg?style=social&label=Star)](https://github.com/fluent-cms/fluent-cms/stargazers)
+Welcome to Fluent CMS! If you find it useful, please give it a star ⭐
 
-Fluent CMS is an open-source content management system designed to simplify the workflow for web development. By dynamically generating APIs and web pages based on schema definitions, Fluent CMS reduces repetitive tasks and accelerates project development.
+## What is it
 
-## Key Features
+Fluent CMS is an open-source content management system designed to simplify the workflow for web development. 
+- It provides a set of CRUD(Create, Read, Update, Delete) Restful APIs for any entities based on your configuration.
+- You can add your own logic by registering hook functions before or after access databases.
+- It provides admin panel for you to manage data, the admin panel have a rich set of inputs, test, number, datetime, dropdown, image, image gallery, and rich text editor.
+- It provides a schema builder for you to define entity and attributes.
+  
+## Live Demo - A blog website build by Fluent CMS 
+   - Admin Panel https://fluent-cms-admin.azurewebsites.net/
+      - Email: `admin@cms.com`
+      - Password: `Admin1!`  
+   - Public Site : https://fluent-cms-ui.azurewebsites.net/
 
-- **Dynamic Schema**: No more hard coding. Change your schema definition, and Fluent CMS updates your backend and frontend automatically.
-- **API Generation**: Automatically generate CRUD APIs based on your schema definitions.
-- **Flexible Frontend**: Use any frontend framework or library to create dynamic web pages.
-- **Database Integration**: Seamlessly integrates with popular databases like SQL Server, PostgreSQL, and MySQL.
-- **Extensible**: Easily extend and customize functionalities with plugins and modules.
-
-## Getting Started
-
-### Prerequisites
-
-- .NET Core SDK
-- A supported database (SQL Server, PostgreSQL, MySQL)
-- Node.js (optional, for frontend development)
-
-### Installation
-
-1. **Clone the Repository**
-   ```sh
-   git clone https://github.com/your-repo/fluent-cms.git
-   cd fluent-cms
+## Add Fluent CMS to your own project
+1. Create your own WebApplication.
+2. Add FluentCMS package
+   ```shell
+   dotnet add package FluentCMS
+   # the next command copy compiled Admin Panel code to your wwwroot, 
+   # The frontend code was write in React and Jquery, source code is admin-ui, also in this repo
+   # The following command is for Mac,
+   # for windows the directory should be at $(NuGetPackageRoot)fluentcms\1.0.0\staticwebassets
+   # Please change 0.0.3 to the correct version number    
+   cp -a ~/.nuget/packages/fluentcms/0.0.3/staticwebassets wwwroot 
    ```
-
-2. **Build and Run the Application**
-   ```sh
-   dotnet build
-   dotnet run
+3. Modify Program.cs, add the following line before builder.Build(), the input parameter is the connection string of database.
    ```
-
-### Customizing the Frontend
-
-Fluent CMS does not enforce any specific frontend framework. You can use React, Angular, Vue, or any other library to build your user interface. Simply make HTTP requests to the generated APIs to interact with your data.
-
-## Contributing
-
-We welcome contributions from the community! To contribute:
-
-1. Fork the repository
-2. Create a new branch for your feature or bugfix
-3. Make your changes
-4. Submit a pull request
-
-## Support
-
-If you encounter any issues or have questions, please check the [FAQ](https://github.com/fluent-cms/fluent-cms/wiki/FAQ) or [open an issue](https://github.com/fluent-cms/fluent-cms/issues).
-
----
-
-Feel free to customize this wiki homepage to better fit your specific Fluent CMS implementation and additional features.
+   //Currently FluentCMS support AddSqliteCms, AddSqlServerCms 
+   builder.AddSqliteCms("Data Source=cms.db").PrintVersion();
+   var app = builder.Build();
+   ```
+4. Add the following line After builder.Build()
+   ```
+   //this function bootstrap router, initialize Fluent CMS schema table
+   await app.UseCmsAsync(false);
+   ```
+5. If everthing is good, when the app starts, when you go to the home page, you should see the empty Admin Panel
+   Here is a quickstart on how to use the Admin Panel [Quickstart.md](doc%2FQuickstart.md) 
+6. If you want to have a look at how FluentCMS handles one to many, many-to-many relationships, just add the following code
+    ```
+    var schemaService = app.GetCmsSchemaService();
+    await schemaService.AddOrSaveSimpleEntity("student", "Name", null, null);
+    await schemaService.AddOrSaveSimpleEntity("teacher", "Name", null, null);
+    await schemaService.AddOrSaveSimpleEntity("class", "Name", "teacher", "student");   
+   ```
+   These code created 3 entity, class and teacher has many-to-one relationship. class and student has many-to-many relationship
+7. To Add you own business logic, you can add hook, before or after CRUD. For more hook example, have a look at  [Program.cs](server%2FFluentCMS.App%2FProgram.cs)
+    ```
+   var hooks = app.GetCmsHookFactory();
+   hooks.AddHook("teacher", Occasion.BeforeInsert, Next.Continue, (IDictionary<string,object> payload) =>
+   {
+      payload["Name"] = "Teacher " + payload["Name"];
+    });
+   ```
+8. Source code of this example can be found at  [WebApiExamples](examples%2FWebApiExamples)  
+## Core Concepts
+   - Understanding concepts like Entity, Attributes, View is crucial for using and customizing Fluent CMS.     
+   - Detailed in [Concepts.md](https://github.com/fluent-cms/fluent-cms/blob/main/doc%2FConcepts.md)
+## Development
+![overview.png](https://github.com/fluent-cms/fluent-cms/raw/main/doc%2Fdiagrams%2Foverview.png)
+- Web Server: 
+  - Code [FluentCMS](https://github.com/fluent-cms/fluent-cms/blob/main/..%2Fserver%2FFluentCMS)
+  - Doc [Server](https://github.com/fluent-cms/fluent-cms/blob/main/doc%2FDevelopment.md#Server)
+- Admin Panel Client:
+  - Code [admin-ui](https://github.com/fluent-cms/fluent-cms/blob/main/..%2Fadmin-ui)
+  - Doc [Admin-Panel-UI](https://github.com/fluent-cms/fluent-cms/blob/main/doc%2FDevelopment.md#Admin-Panel-UI)
+- Schema Builder: 
+  - Code [schema-ui](https://github.com/fluent-cms/fluent-cms/blob/main/..%2Fserver%2FFluentCMS%2Fwwwroot%2Fschema-ui)
+  - Doc [Schema-Builder-UI](https://github.com/fluent-cms/fluent-cms/blob/main/doc%2FDevelopment.md#Schema-Builder-UI)
+- Demo Public Site:
+  - Code [ui](https://github.com/fluent-cms/fluent-cms/blob/main/..%2Fui)
+## Deployment
+Fluent CMS has terraForm code for deploy it to AWS EKS, view the wiki page for detail https://github.com/fluent-cms/fluent-cms/wiki/Deploy-Asp.net-Core-Application(Fluent%E2%80%90CMS)-to-Cloud-(EKS-%E2%80%90-AWS-Elastic-Kubernetes-Service)--using-terraform-and-helm
