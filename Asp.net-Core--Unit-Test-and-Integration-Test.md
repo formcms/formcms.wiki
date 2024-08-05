@@ -1,5 +1,5 @@
 [![GitHub stars](https://img.shields.io/github/stars/fluent-cms/fluent-cms.svg?style=social&label=Star)](https://github.com/fluent-cms/fluent-cms/stargazers)
-Welcome to Fluent CMS! If you find it useful, please give it a star ⭐
+Welcome to [Fluent CMS](https://github.com/fluent-cms/fluent-cms) If you find it useful, please give it a star ⭐
 
 [Fluent CMS](https://github.com/fluent-cms/fluent-cms) - a Universal Entity CRUD (Create, Read, Update, Delete) APIs/UIs framework. As the project supports multiple database platforms, it is essential to implement test automation. We conduct two types of tests: unit tests and integration tests. However, we prefer integration tests over unit tests for the following reasons:
 
