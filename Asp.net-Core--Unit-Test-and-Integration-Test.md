@@ -10,7 +10,7 @@ Welcome to Fluent CMS! If you find it useful, please give it a star ⭐
 3. **Real-World Issues**: Unit tests often cannot identify real-world issues, such as database connection failures or data duplications. For instance, a unit test might pass for a data retrieval function, but an integration test could reveal problems like connection timeouts or duplicate data entries in a real database environment.
 
 ## Unit Test
-We implement unit test in the project  [FluentCMS.Tests](..%2F..%2Fserver%2FFluentCMS.Tests)
+We implement unit test in the project  [FluentCMS.Tests](https://github.com/fluent-cms/fluent-cms/tree/main/server/FluentCMS.Tests)
 
 The target service SchemaService is ideal for unit test because:
 - It's easy to mock its dependencies. we can easily mock up it's date layer dependency `SqliteDefinitionExecutor` and `SqliteKateProvider`.
