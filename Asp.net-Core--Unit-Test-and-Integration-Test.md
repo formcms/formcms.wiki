@@ -38,8 +38,8 @@ public class SchemaServiceTests :IAsyncLifetime{
 ```
 ## Integration Test
 We have two integration Test,  
-- [FluentCMS.IntegrationTests](..%2F..%2Fserver%2FFluentCMS.Blog.Tests) tests a basic workflow of from create schema to data CRUD.
-- [FluentCMS.App.Tests](..%2F..%2Fserver%2FFluentCMS.App.Tests) tests how to implement user's own business logic using hook functions.
+- [FluentCMS.Blog.Tests](https://github.com/fluent-cms/fluent-cms/blob/main/doc/wiki/..%2F..%2Fserver%2FFluentCMS.Blog.Tests) tests a basic workflow of from create schema to data CRUD.
+- [FluentCMS.App.Tests](https://github.com/fluent-cms/fluent-cms/tree/main/server/FluentCMS.App.Tests) tests how to implement user's own business logic using hook functions.
 
 ### Using Integration Test to Test Multiple Database Platform
 We want fluentCMS works on the following scenarios
