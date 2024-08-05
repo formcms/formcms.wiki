@@ -1,4 +1,5 @@
-Please give me a like, if you think this wiki makes sense.
+[![GitHub stars](https://img.shields.io/github/stars/fluent-cms/fluent-cms.svg?style=social&label=Star)](https://github.com/fluent-cms/fluent-cms/stargazers)
+Welcome to [Fluent CMS](https://github.com/fluent-cms/fluent-cms) If you find it useful, please give it a star ⭐
 
 In our ASP.NET Core application, we aim to avoid throwing exceptions for control flow due to the difficulties it introduces. Instead, we prefer returning `Result` objects using the [FluentResults](https://github.com/altmann/FluentResults) library.
 
