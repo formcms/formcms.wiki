@@ -58,4 +58,3 @@ Fluent CMS is an open-source content management system designed to simplify the 
       payload["Name"] = "Teacher " + payload["Name"];
     });
    ```
-8. Source code of this example can be found at  [WebApiExamples](https://github.com/fluent-cms/fluent-cms/tree/main/examples/WebApiExamples)  
