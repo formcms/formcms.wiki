@@ -58,22 +58,4 @@ Fluent CMS is an open-source content management system designed to simplify the 
       payload["Name"] = "Teacher " + payload["Name"];
     });
    ```
-8. Source code of this example can be found at  [WebApiExamples](examples%2FWebApiExamples)  
-## Core Concepts
-   - Understanding concepts like Entity, Attributes, View is crucial for using and customizing Fluent CMS.     
-   - Detailed in [Concepts.md](https://github.com/fluent-cms/fluent-cms/blob/main/doc%2FConcepts.md)
-## Development
-![overview.png](https://github.com/fluent-cms/fluent-cms/raw/main/doc%2Fdiagrams%2Foverview.png)
-- Web Server: 
-  - Code [FluentCMS](https://github.com/fluent-cms/fluent-cms/blob/main/..%2Fserver%2FFluentCMS)
-  - Doc [Server](https://github.com/fluent-cms/fluent-cms/blob/main/doc%2FDevelopment.md#Server)
-- Admin Panel Client:
-  - Code [admin-ui](https://github.com/fluent-cms/fluent-cms/blob/main/..%2Fadmin-ui)
-  - Doc [Admin-Panel-UI](https://github.com/fluent-cms/fluent-cms/blob/main/doc%2FDevelopment.md#Admin-Panel-UI)
-- Schema Builder: 
-  - Code [schema-ui](https://github.com/fluent-cms/fluent-cms/blob/main/..%2Fserver%2FFluentCMS%2Fwwwroot%2Fschema-ui)
-  - Doc [Schema-Builder-UI](https://github.com/fluent-cms/fluent-cms/blob/main/doc%2FDevelopment.md#Schema-Builder-UI)
-- Demo Public Site:
-  - Code [ui](https://github.com/fluent-cms/fluent-cms/blob/main/..%2Fui)
-## Deployment
-Fluent CMS has terraForm code for deploy it to AWS EKS, view the wiki page for detail https://github.com/fluent-cms/fluent-cms/wiki/Deploy-Asp.net-Core-Application(Fluent%E2%80%90CMS)-to-Cloud-(EKS-%E2%80%90-AWS-Elastic-Kubernetes-Service)--using-terraform-and-helm
+8. Source code of this example can be found at  [WebApiExamples](https://github.com/fluent-cms/fluent-cms/tree/main/examples/WebApiExamples)  
