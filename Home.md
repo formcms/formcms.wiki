@@ -26,8 +26,8 @@ Fluent CMS is an open-source content management system designed to simplify the 
    # The frontend code was write in React and Jquery, source code is admin-ui, also in this repo
    # The following command is for Mac,
    # for windows the directory should be at $(NuGetPackageRoot)fluentcms\1.0.0\staticwebassets
-   # Please change 0.0.3 to the correct version number    
-   cp -a ~/.nuget/packages/fluentcms/0.0.3/staticwebassets wwwroot 
+   # Please change 0.0.4 to the correct version number    
+   cp -a ~/.nuget/packages/fluentcms/0.0.4/staticwebassets wwwroot 
    ```
 3. Modify Program.cs, add the following line before builder.Build(), the input parameter is the connection string of database.
    ```
