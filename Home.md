@@ -6,6 +6,7 @@ Welcome to the FormCMS documentation wiki.
 
 | Page | Description |
 |------|-------------|
+| [Setup](./Setup.md) | Development and production environment setup |
 | [Architecture](./Architecture.md) | Detailed component architecture and system design |
 | [Performance & Scalability](./Performance-Scalability.md) | Benchmarks, optimization strategies, and scaling guides |
 
@@ -17,4 +18,4 @@ Welcome to the FormCMS documentation wiki.
 
 ## 🚀 Getting Started
 
-See the [Quick Start guide](../../README.md#-quick-start) in the main README.
+See the [Quick Start guide](https://github.com/formcms/formcms/README.md#-quick-start) in the main README.
