@@ -8,6 +8,7 @@ Welcome to the FormCMS documentation wiki.
 |------|-------------|
 | [Setup](./Setup.md) | Development and production environment setup |
 | [Architecture](./Architecture.md) | Detailed component architecture and system design |
+| [Orchestrator Strategy](./Orchestrator-Strategy.md) | Multi-agent pipeline design and debugging approach |
 | [Performance & Scalability](./Performance-Scalability.md) | Benchmarks, optimization strategies, and scaling guides |
 
 ## 🔗 Quick Links
