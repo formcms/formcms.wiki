@@ -9,7 +9,24 @@ Welcome to the FormCMS documentation wiki.
 | [Setup](./Setup.md) | Development and production environment setup |
 | [Architecture](./Architecture.md) | Detailed component architecture and system design |
 | [Orchestrator Strategy](./Orchestrator-Strategy.md) | Multi-agent pipeline design and debugging approach |
+| [Building a System](./Building-a-System.md) | **Core Workflow**: Entity -> Seed -> Query -> Page |
+| [Page Templates & Interactivity](./Page-Templates-Interactivity.md) | Handlebars SSR, Alpine.js, SDK architecture |
+| [Engagement Features](./Engagement-Features.md) | Likes, shares, bookmarks, views, toplist, tracking |
+| [Contributing](./Contributing.md) | Extending FormCMS with new components |
 | [Performance & Scalability](./Performance-Scalability.md) | Benchmarks, optimization strategies, and scaling guides |
+
+### 👤 Who Should Read What?
+
+| Page | Best For |
+|------|----------|
+| Setup | DevOps, New Contributors |
+| Architecture | System Architects, Senior Devs |
+| Building a System | Developers |
+| Orchestrator Strategy | AI/ML Engineers, Backend Devs |
+| Page Templates | Frontend Devs |
+| Engagement Features | Full-Stack Devs, Product Managers |
+| Contributing | Contributors, Plugin Developers |
+| Performance & Scalability | DevOps, Performance Engineers |
 
 ## 🔗 Quick Links
 
