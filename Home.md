@@ -2,6 +2,12 @@
 
 Welcome to the FormCMS documentation wiki.
 
+## 🎯 New Here? Start with These
+
+1. **[Setup](./Setup.md)** – Get your development environment running
+2. **[Architecture](./Architecture.md)** – Understand the system components
+3. **[Building a System](./Building-a-System.md)** – Learn the core workflow
+
 ## 📚 Documentation
 
 | Page | Description |
