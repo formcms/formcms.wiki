@@ -27,12 +27,15 @@ _Verify that `http://127.0.0.1:5000` is accessible._
 ### 3. Start Development Server
 ```bash
 # From formmate root
+npm i
 npm run setup
 npm run dev
 ```
 Visit **http://127.0.0.1:5173** to start building!
 
 > **Note:** Use `127.0.0.1` instead of `localhost` to ensure cookies are shared correctly.
+
+
 > **Note:** During setup, formcms backend needs to be manually restarted to load new configuration.
 
 ### 💡 Try it out
